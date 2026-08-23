@@ -26,7 +26,7 @@ class IndexContactRequest extends FormRequest
             'keyword' => ['nullable', 'string', 'max:255'],
             'gender' => ['nullable', 'integer', 'in:0,1,2,3'],
             'category_id' => ['nullable', 'integer', 'exists:categories,id'],
-            'dat' => ['nullable', 'date'],
+            'date' => ['nullable', 'date'],
         ];
     }
 }
